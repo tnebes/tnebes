@@ -1,16 +1,16 @@
 # tnebes
 
-* uses Java, PHP, Python, Typescript.
-* likes wrestling with bugs and other 'unwanted behaviours'.
-* actually enjoys reading lenghty documentation.
+professional meat proxy.
 
 ## 🔭 Is working on
 
-* developing Java Web Applications
-* unit testing using Mockito and JUnit5
+* distributed systems and cloud architecture.
+* AI orchestration and workflow automation.
+* procedural animation and cinematics.
 
-## 🌱 Is learning
+## 🌱 Is exploring
 
-* Adobe Experience Manager
-* Spring Boot
-* Rust
+* the capabilities and limitations of AI.
+* turning AI reasoning into reproducible, reusable tooling.
+* what an individual can build with access to machine intelligence.
+* burning as little tokens as possible
